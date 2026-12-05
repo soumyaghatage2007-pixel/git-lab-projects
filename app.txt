@@ -2,3 +2,4 @@ base application code
 Feature A:Login Module
 Feature B:student regestation
 Feature C:attendence module
+Feature D:Fee management
